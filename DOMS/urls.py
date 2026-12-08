@@ -1,7 +1,7 @@
 """DOMS URL Configuration
 
 The `urlpatterns` list routes URLs to views. For more information please see:
-    https://docs.djangoproject.com/en/4.1/topics/http/urls/
+    https://docs.djangoproject.com/en/5.2/topics/http/urls/
 Examples:
 Function views
     1. Add an import:  from my_app import views
@@ -15,19 +15,21 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
-from odms import views
 from user import views as user_view
-from django.contrib.auth.views import LoginView,LogoutView
+from django.contrib.auth.views import LoginView, LogoutView
 from django.conf import settings
 from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('odms.urls')),
-    path('register/',user_view.register, name='user-register'),
+    path('register/', user_view.register, name='user-register'),
     path('profile/', user_view.profile, name='user-profile'),
     path('profile/update/', user_view.profile_update, name='user-profile-update'),
     path('', LoginView.as_view(template_name='login.html'), name='user-login'),
     path('logout/', LogoutView.as_view(template_name='logout.html'), name='user-logout'),
-    
 ]
+
+# Serve uploaded profile images from MEDIA_ROOT during development.
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

@@ -1,0 +1,9 @@
+# Tested on Python 3.12
+Django==5.2.20
+django-crispy-forms==2.7
+crispy-bootstrap4==2026.2
+pillow==13.0.0
+
+# Optional: only needed when the external SQL Server database is enabled
+# (see "Enabling SQL Server" in README.md).
+# mssql-django==2.0.0

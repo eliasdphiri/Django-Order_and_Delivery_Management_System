@@ -7,9 +7,11 @@ from django.dispatch import receiver
 @receiver(post_save, sender=User)
 def create_profile(sender, instance, created, **kwargs):
     if created:
-        Profile.objects.create(staff=instance)
+        Profile.objects.create(customer=instance)
 
 
 @receiver(post_save, sender=User)
 def save_profile(sender, instance, **kwargs):
-    instance.profile.save()
+    # Users created before the Profile model existed have no profile yet.
+    profile, _ = Profile.objects.get_or_create(customer=instance)
+    profile.save()

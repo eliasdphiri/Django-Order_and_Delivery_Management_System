@@ -1,5 +1,5 @@
-from django.shortcuts import render,redirect
-from django.contrib.auth.forms import UserCreationForm
+from django.shortcuts import render, redirect
+from django.contrib.auth.decorators import login_required
 from .forms import CreateUserForm, ProfileUpdateForm, UserUpdateForm
 
 # Create your views here.
@@ -13,18 +13,20 @@ def register(request):
     else:
         form = CreateUserForm()
     context = {
-        'form':form
-        
+        'form': form,
     }
-    return render(request, 'register.html',context)
+    return render(request, 'register.html', context)
 
 
+@login_required
 def profile(request):
     context = {
 
     }
     return render(request, 'profile.html', context)
 
+
+@login_required
 def profile_update(request):
     if request.method == 'POST':
         u_form = UserUpdateForm(request.POST, instance=request.user)
