@@ -1,5 +1,7 @@
 # Order and Delivery Management System (Django)
 
+[![tests](https://github.com/eliasdphiri/Django-Order_and_Delivery_Management_System/actions/workflows/tests.yml/badge.svg)](https://github.com/eliasdphiri/Django-Order_and_Delivery_Management_System/actions/workflows/tests.yml)
+
 ## Overview
 
 This repository documents the integration of an Order and Delivery Management System (ODMS) with a 3rd party Point of Sale (POS) and SQL database for efficient order processing, inventory tracking, and data management. The fully customizable ODMS system can be implemented to seamlessly integrate with a 3rd party POS system and SQL database, replacing off-the-shelf systems.
