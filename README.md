@@ -1,8 +1,8 @@
-# Project Name
+# Order and Delivery Management System (Django)
 
 ## Overview
 
-This repository documents the integration of an Order and Delivery Management System (ODMS) with a 3rd party Point of Sale (POS) and SQL database for efficient order processing, inventory tracking, and data management. The fully customizable ODMS system can be implemented to seamlessly integrate with a 3rd party POS system and SQL database, replacing Off-the-self systems.
+This repository documents the integration of an Order and Delivery Management System (ODMS) with a 3rd party Point of Sale (POS) and SQL database for efficient order processing, inventory tracking, and data management. The fully customizable ODMS system can be implemented to seamlessly integrate with a 3rd party POS system and SQL database, replacing off-the-shelf systems.
 
 ## System Components
 
@@ -48,4 +48,4 @@ An external SQL database will be used together with the native sqlite3 database 
 - **Efficient Data Management:** The external SQL database acts as a reliable source of truth, ensuring data accuracy and integrity.
 
 This integration aims to streamline the order and inventory management processes, offering a more efficient and error-resistant solution for any FMCG business. Feel free to refer to the documentation for further details and implementation guidelines.
-You can also contact me at elias@eliasdphiri.com or eliasdphiri217@gmail.com
+Questions or a similar project in mind? Reach me on [LinkedIn](https://www.linkedin.com/in/eliasdanphiri) or through [my website](https://eliasdanphiri-site.web.app).
