@@ -151,3 +151,7 @@ Steps:
 Do not run `migrate --database=sageodms`. The ERP schema is owned by the ERP system. The router blocks every schema change on that connection, but the command would still create Django's own migration bookkeeping table there.
 
 Questions or a similar project in mind? Reach me on [LinkedIn](https://www.linkedin.com/in/eliasdanphiri) or through [my website](https://eliasdanphiri-site.web.app).
+
+## License
+
+MIT. See [LICENSE](LICENSE). Third-party files under `static/` keep their own licenses.
