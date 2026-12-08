@@ -154,4 +154,4 @@ Questions or a similar project in mind? Reach me on [LinkedIn](https://www.linke
 
 ## License
 
-MIT. See [LICENSE](LICENSE). Third-party files under `static/` keep their own licenses.
+MIT. See [LICENSE](LICENSE).
